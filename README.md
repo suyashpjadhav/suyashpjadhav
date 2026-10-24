@@ -48,20 +48,18 @@ I build AI-powered products end to end, from the model and retrieval layer to th
 
 ## Experience
 
-### Software Engineer Intern (Backend & AI Agents) | Indunex AI
+### Software Engineer Intern | Indunex AI
 `May 2026 – Jul 2026 · Remote`
 
-**Workflow automation and AI agents for a manufacturing ERP.**
+**Workflow automation for a manufacturing ERP.**
 
 **Key Work:**
 - Built a **DAG-based workflow execution engine** supporting 8+ node types, each with MongoDB-backed execution logic, passing context between nodes via topological sorting so every downstream AI agent receives the accumulated output of all upstream nodes
 - Collaborated on an **agentic pipeline** that monitors 8+ workflow data sources, detects anomalies (overdue tasks, budget overruns, low stock) and triggers actions (emails, logs) autonomously
-- Developed **Inngest** background functions for scheduled workflow triggers, BOM finalization, Google Form polling and inventory import, enabling durable, serverless job processing
+- Developed **Inngest** background functions for scheduled workflow triggers, Google Form polling and inventory import, enabling durable, serverless job processing
 - Built agent activity logging that stores tool calls, results, reasoning traces and run IDs in MongoDB for debugging and audit trails
-- Implemented deadline monitoring in work-order nodes that detects overdue tasks and emails Clerk-authenticated assignees via Nodemailer/Resend
-- Merged work-order state across MongoDB, Clerk metadata and node config using a defined priority hierarchy, and shipped a **WhatsApp-native interface** for field workers
 
-**Tech Stack:** Node.js, MongoDB, Inngest, Clerk, graphology-dag, Nodemailer, Resend
+**Tech Stack:** Node.js, MongoDB, Inngest, graphology-dag
 
 ---
 
