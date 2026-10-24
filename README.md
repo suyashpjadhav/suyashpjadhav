@@ -27,7 +27,7 @@
 
 ## Highlights
 
-- **Software Engineer Intern at Indunex AI**: built a DAG-based workflow engine and agentic automation for a manufacturing ERP
+- **Software Engineer Intern at Indunex AI**: built a DAG-based workflow engine and workflow automation for a manufacturing ERP
 - **Research Intern (ML), BIT Mesra**: lifted a potato disease classifier from **69.94% to 86.06%** accuracy in the AgriAid project
 - **IntervAI** is used by **100+ students** for AI-powered interview prep
 
