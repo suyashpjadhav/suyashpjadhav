@@ -4,8 +4,7 @@
 
 <h3 align="center">
   Final-Year CSE Student at <b>BIT Mesra</b> |
-  Backend & AI Agents Engineer |
-  Gen AI & ML
+  Software Engineer | Agentic AI Systems| Gen AI & ML
 </h3>
 
 <p align="center">
