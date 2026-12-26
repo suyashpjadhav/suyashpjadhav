@@ -34,7 +34,7 @@
 - **Backend that holds up in production**: async job queues, retries, caching (**~22 s → ~2.3 s**), idempotency and CI-tested APIs
 - **Agentic AI**: LangGraph agents with function calling and human-in-the-loop approval, plus RAG pipelines and evaluation harnesses
 - **Android**: released **Scrollin**, a native Kotlin + Jetpack Compose app ([download APK](https://github.com/suyashpjadhav/Scrollin/releases/tag/v1.1.2))
-- **Product-minded**: I build for real users and measure the outcome, from 100+ IntervAI users to latency and accuracy metrics
+- **Product-minded**: I build for real users and measure the outcome, from 200+ IntervAI users to latency and accuracy metrics
 - **Problem solving**: **1500+** DSA problems solved, **Codeforces Specialist** (max 1499)
 
 ---
