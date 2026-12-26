@@ -316,7 +316,6 @@ I like building things people actually use, so I think about the user and the ou
 
 - **Codeforces Specialist** (max rating 1499); **1500+** DSA and competitive programming problems solved
 - Smart India Hackathon (SIH) internal-round finalist, BIT Mesra
-- Qualified JEE Main and Advanced 2023; top 3% category rank in JEE Main on the first attempt
 - **Senior Consultant, 180 Degrees Consulting, BIT Mesra:** organized the 2024 consulting cohort for 2000+ students from 15+ colleges
 - **Events Lead, Leo Club, BIT Mesra:** led all events of Deepotsav 2025, increasing participants by 50% year over year
 
